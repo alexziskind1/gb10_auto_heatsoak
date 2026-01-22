@@ -1,0 +1,53 @@
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+.vscode/
+.idea/
+*.code-workspace
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Logs / Outputs (this project) =====
+out/
+out_rollup/
+**/telemetry.csv
+**/events.jsonl
+**/gpu_burn_stdout.log
+**/stdout_*.log
+**/run_meta.json
+*.log
+*.csv
+*.jsonl
+
+# If you want to keep summary outputs tracked, comment these out:
+# out_rollup/summary.csv
+# out_rollup/latest_by_tag.csv
+# out_rollup/summary.md
+
+# ===== GPU-burn (if vendored in repo) =====
+gpu-burn/
+gpu_burn
+*.o
+
+# ===== Misc =====
+*.pid
+*.lock
